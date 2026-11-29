@@ -1,0 +1,13 @@
+VERBO 1.4.0 | A Palavra Viva
+
+Abra index.html em um navegador atualizado. A leitura integral requer internet para consultar os arquivos JSON das traduções. Não há servidor próprio, conta ou instalação. Favoritos, notas, marcações e progresso são locais ao navegador.
+
+Novidades: 174 referências bíblicas únicas e 102 devocionais originais em português simples, cada um com título, referência, passagem bíblica carregada da edição escolhida e quatro parágrafos de contexto, reflexão e aplicação. As duas sequências são independentes e embaralhadas de forma determinística; não repetem dentro dos respectivos ciclos de 174 e 102 dias. Depois de cada ciclo, o acervo volta a ser usado. Atualização ao abrir a página, voltar à aba e em até 15 segundos após a meia-noite local enquanto a aba estiver ativa. A mudança da sequência nesta versão pode repetir conteúdo de versões anteriores. Seletor de traduções reformulado com cartões, descrições, edição selecionada e disponibilidade por livro.
+
+Marca-texto: toque ou clique em um versículo, selecione uma das seis cores ou escolha uma personalizada. A marcação fica salva na tradução e referência selecionadas. Quatro temas, botões com bordas arredondadas e transições, estúdio de imagens PNG, busca, favoritos, notas, histórico e plano de leitura.
+
+Traduções: Bíblia Livre (CC BY 3.0), Almeida 1911 (domínio público), Nova Bíblia de Acesso Livre (CC BY-SA 4.0; a fonte informa algumas lacunas em versículos) e Novo Testamento Almeida 1819 Atualizado (CC BY-NC-ND 3.0, somente Novo Testamento, para uso não comercial). A versão do NT não oferece livros do AT. O versículo diário usa Bíblia Livre, identificada no cartão, quando a versão selecionada não contém a passagem. Créditos e links de fonte/licença no site. As reflexões são textos editoriais, não citações bíblicas. Para publicação comercial, remova a edição NT 1819 ou obtenha autorização. Textos obtidos via biblia.publica.
+
+Publicação gratuita: coloque index.html na raiz de um repositório GitHub e habilite Settings > Pages > Deploy from a branch. Selecione a branch principal e a pasta raiz. HTTPS é recomendado para compartilhamento nativo. Não foi publicado em URL pública.
+
+Validação: sintaxe JavaScript e testes Chromium a 1440, 390 e 320 pixels, com dados controlados usados apenas em teste. Foram testadas a sequências de 174 referências e 102 reflexões, as reflexões, temas, seleção de traduções, marca-texto e PNG. A conexão real aos arquivos de João nas novas traduções foi confirmada pelo computador conectado via Desktop Commander. Nem todos os livros, referências e navegadores foram testados individualmente. O produto não contém dados de teste.
