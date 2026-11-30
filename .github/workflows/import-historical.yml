@@ -1,0 +1,22 @@
+name: Importar edicoes historicas autorizadas
+on:
+  push:
+    branches: [historical-import]
+    paths: ['scripts/import-historical.py', '.github/workflows/import-historical.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importar EPUBs e preparar leitor
+        run: python3 scripts/import-historical.py
+      - name: Registrar arquivos importados
+        run: |
+          git config user.name "Verbo import"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historical/
+          git commit -m "Importa edicoes portuguesas licenciadas e texto para leitor"
+          git push
