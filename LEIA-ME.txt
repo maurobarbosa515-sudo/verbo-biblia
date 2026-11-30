@@ -18,3 +18,5 @@ Verbo 1.6.0 — Biblioteca histórica: sete edições em português armazenadas 
 Verbo 1.6.1 — Seletor personalizado de capítulos, leitura sem páginas de créditos/manuscritos, créditos compactos e fonte persistente.
 
 Verbo 1.6.2 — Layout mobile, seletor visual de imagens, histórico de navegação e validação de dados. JavaScript separado e CSP; cabeçalhos adicionais na Vercel.
+
+Verbo 1.6.3 — Rotas de leitura com endereços próprios, navegação de retorno e botão Voltar no cabeçalho.
