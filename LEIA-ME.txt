@@ -16,3 +16,5 @@ Validação: sintaxe JavaScript e testes Chromium a 1440, 390 e 320 pixels, com 
 Verbo 1.6.0 — Biblioteca histórica: sete edições em português armazenadas em historical/*.json. Tradução popular Une Sacra (unesacra.com), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Adaptação de formato EPUB para JSON, sem reescrita, exclusivamente para uso não comercial. As fontes de cada edição constam nos respectivos arquivos. Jasar e Eli permanecem como guias históricos, sem texto integral identificado.
 
 Verbo 1.6.1 — Seletor personalizado de capítulos, leitura sem páginas de créditos/manuscritos, créditos compactos e fonte persistente.
+
+Verbo 1.6.2 — Layout mobile, seletor visual de imagens, histórico de navegação e validação de dados. JavaScript separado e CSP; cabeçalhos adicionais na Vercel.
